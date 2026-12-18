@@ -1,0 +1,13 @@
+{
+  "_nota": "Listas del Modo Juego. eficiencia: apps que pasan a modo eficiencia de Windows 11 (siguen abiertas). bajarPrioridad: solo prioridad baja (apps de voz como Discord, para no cortar el audio). cerrarProcesos y detenerServicios: vacias por defecto; agrega nombres si quieres que el Modo Juego los cierre.",
+  "modoJuego": {
+    "eficiencia": [
+      "steamwebhelper", "msedge", "msedgewebview2", "chrome", "opera", "brave", "firefox", "vivaldi",
+      "WhatsApp", "WhatsApp.Root", "Telegram", "Spotify", "Notion", "Slack", "Teams", "ms-teams",
+      "Code", "OneDrive", "Dropbox", "GoogleDriveFS", "SearchHost", "EpicWebHelper", "lghub", "RazerAppEngine"
+    ],
+    "bajarPrioridad": [ "Discord" ],
+    "cerrarProcesos": [],
+    "detenerServicios": []
+  }
+}
